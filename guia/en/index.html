@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-foto-muda-so-o-detalhe/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Change Just One Detail — point to a part of the photo and the AI changes only that part</title>
 <meta name="description" content="Asked for a different shirt and got a different person? Use ready-to-use AI prompts to change just the outfit, color, lettering, or background. Then use the checklist to review the result.">
 <meta property="og:title" content="Change Just One Detail: the AI changes only the part of the photo you point to">
-<meta property="og:description" content="Ready-to-use prompts to change the outfit, brand color, lettering, or background and keep the rest of your photo intact. Free at inema.club.">
-<meta property="og:image" content="https://inematds.github.io/foto-muda-so-o-detalhe/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/foto-muda-so-o-detalhe/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/foto-muda-so-o-detalhe/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/foto-muda-so-o-detalhe/guia/es/">
+<meta property="og:description" content="Ready-to-use prompts to change the outfit, brand color, lettering, or background and keep the rest of your photo intact. Free at arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-foto-muda-so-o-detalhe/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-foto-muda-so-o-detalhe/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-foto-muda-so-o-detalhe/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-foto-muda-so-o-detalhe/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -293,8 +294,8 @@
 .fica,.igual,.gota{margin:10px 0 0;font:600 .85rem Inter,sans-serif;color:var(--txt)}
 .cartaz{position:relative;margin:4px auto 0;max-width:260px;padding:14px;border-radius:12px;background:var(--card);border:1px solid var(--line);text-align:center}
 .faixa{position:relative;height:46px;border-radius:8px;background:#a3a3a3;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.faixa-nova{position:absolute;inset:0;background:#FACC15}
-.faixa span{position:relative;font:800 1.1rem Sora,sans-serif;color:#1a1206;letter-spacing:.06em}
+.faixa-nova{position:absolute;inset:0;background:#6C67BD}
+.faixa span{position:relative;font:800 1.1rem Sora,sans-serif;color:#0a0a14;letter-spacing:.06em}
 .cartaz-txt{margin:8px 0 0;font-size:.85rem;color:var(--mut)}
 .codigo,.fonte-chip{display:inline-block;margin:12px 6px 0 0;padding:4px 10px;border-radius:999px;border:1px solid var(--amb);font:600 .82rem "JetBrains Mono",monospace}
 .mira{display:inline-block;margin-top:8px;font:600 .8rem Sora,sans-serif;color:var(--amb)}
@@ -310,7 +311,7 @@
 .pote span{font:700 .72rem Sora,sans-serif;color:#fff}
 .pote.mini{width:40px;height:48px}
 .contorno-p{position:absolute;left:50%;top:50%;width:68px;height:80px;margin:-40px 0 0 -34px;border:3px dashed var(--amb);border-radius:12px}
-.cardapio{width:110px;padding:10px;border-radius:12px;background:#fffbeb;color:#1a1206;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px}
+.cardapio{width:110px;padding:10px;border-radius:12px;background:#fffbeb;color:#0a0a14;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px}
 .cardapio p{margin:0;font:700 .8rem Sora,sans-serif}
 .cardapio .preco{font-weight:800}
 @media (prefers-reduced-motion: reduce){.scan [data-at]{transition:none}}
@@ -321,9 +322,7 @@
   <span class="marca">
     <a class="logo" href="#top">🎯 Change Just One Detail</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Sections"><a href="#jeitos">4 prompts</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
   <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
@@ -444,15 +443,15 @@
 <article class="jeito-l">
 <div class="scan cn-cor" data-cena="4" data-ms="900"><div class="ctl"><span>Use a color code</span><button data-btn="" type="button">Pause</button></div>
 <div class="cartaz"><div class="faixa"><div class="faixa-nova dep" data-at="3"></div><span>SALE</span></div><p class="cartaz-txt">Saturday, 9 a.m. to 6 p.m.</p></div>
-<p class="codigo" data-at="2">exact color: <b>#FACC15</b></p>
-<p class="gota" data-at="4">eyedropper: #FACC15 ✓ matches the code</p>
+<p class="codigo" data-at="2">exact color: <b>#6C67BD</b></p>
+<p class="gota" data-at="4">eyedropper: #6C67BD ✓ matches the code</p>
 <span class="mira" data-at="1">↳ the banner</span>
 </div>
 <div class="jl-txt">
 <p class="num">Prompt 2</p>
 <h3>Match your exact brand color</h3>
 <p class="bom">Give the AI your color code to get the exact shade of yellow you want.</p>
-<p>Each brand color has a six-character code made up of letters and numbers, like #FACC15. Put the code in the prompt, and the AI applies that color to the area you specify. Then use an image editor's eyedropper to check whether the color matches.</p>
+<p>Each brand color has a six-character code made up of letters and numbers, like #6C67BD. Put the code in the prompt, and the AI applies that color to the area you specify. Then use an image editor's eyedropper to check whether the color matches.</p>
 <p class="analogia"><b>Like in everyday life:</b> bring your color code to the paint store so you go home with the right shade.</p>
 <ul class="chips"><li>use a code in #RRGGBB format</li><li>check with the eyedropper</li></ul>
 </div>
@@ -581,13 +580,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
 </div>
-<pre id="pedidoTxt">Read the https://github.com/inematds/foto-muda-so-o-detalhe repository (README, PROMPTS.md, and CHECKLIST.md). Explain in plain language how to ask an AI image tool to change just one part of my photo and keep the rest the same. Then help me write the prompt for my photo. Ask which part I want to change, what I want it to look like, whether I have a color code or font name, and what should stay the same. Write the final prompt in the format shown in PROMPTS.md so I can paste it into my AI image tool and attach my photo. When I share the result, help me check it against CHECKLIST.md. If anything else changed, write a prompt to fix just that part. Ask for my permission before installing anything on my computer.</pre>
+<pre id="pedidoTxt">Read the https://github.com/linnoff88-dev/arckhe-foto-muda-so-o-detalhe repository (README, PROMPTS.md, and CHECKLIST.md). Explain in plain language how to ask an AI image tool to change just one part of my photo and keep the rest the same. Then help me write the prompt for my photo. Ask which part I want to change, what I want it to look like, whether I have a color code or font name, and what should stay the same. Write the final prompt in the format shown in PROMPTS.md so I can paste it into my AI image tool and attach my photo. When I share the result, help me check it against CHECKLIST.md. If anything else changed, write a prompt to fix just that part. Ask for my permission before installing anything on my computer.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>Just want a prompt you can copy?</h3><p class="mut">All 4 prompts and the prompt for fixes are in <a href="https://github.com/inematds/foto-muda-so-o-detalhe/blob/main/PROMPTS.md" target="_blank" rel="noopener">PROMPTS.md</a>. Replace the text inside &lt; &gt;, then paste the prompt and attach your photo.</p></div>
-<div class="bloco"><h3>Where can I download it?</h3><p class="mut">The kit includes text files and a small program, with no installer. Find it at <a href="https://github.com/inematds/foto-muda-so-o-detalhe" target="_blank" rel="noopener">github.com/inematds/foto-muda-so-o-detalhe</a>.</p></div>
-<div class="bloco"><h3>Are you technical?</h3><p class="mut">You’ll find the commands and files in the <a href="https://github.com/inematds/foto-muda-so-o-detalhe/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/inematds/foto-muda-so-o-detalhe/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+<div class="bloco"><h3>Just want a prompt you can copy?</h3><p class="mut">All 4 prompts and the prompt for fixes are in <a href="https://github.com/linnoff88-dev/arckhe-foto-muda-so-o-detalhe/blob/main/PROMPTS.md" target="_blank" rel="noopener">PROMPTS.md</a>. Replace the text inside &lt; &gt;, then paste the prompt and attach your photo.</p></div>
+<div class="bloco"><h3>Where can I download it?</h3><p class="mut">The kit includes text files and a small program, with no installer. Find it at <a href="https://github.com/linnoff88-dev/arckhe-foto-muda-so-o-detalhe" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-foto-muda-so-o-detalhe</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">You’ll find the commands and files in the <a href="https://github.com/linnoff88-dev/arckhe-foto-muda-so-o-detalhe/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/linnoff88-dev/arckhe-foto-muda-so-o-detalhe/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -596,7 +595,7 @@
 <h2>See the project in action</h2>
 
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
-<style>.gv{--gv-a:var(--amb,var(--fill,#FACC15));--gv-l:var(--line,#272730);--gv-c:var(--card,#16161e);--gv-m:var(--mut,#9a9aa6);margin-top:22px}.gv-grp+.gv-grp{margin-top:44px;padding-top:30px;border-top:1px solid var(--gv-l)}.gv h3{font-family:inherit;font-size:1.15rem;font-weight:700;margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.gv h3:before{content:"";width:4px;height:1em;border-radius:2px;background:var(--gv-a);align-self:center}.gv-n{font-size:.8rem;font-weight:500;color:var(--gv-m)}.gv-ex{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;max-width:1100px}.gv-ex.gv-1{grid-template-columns:minmax(0,860px)}.gv-o{font-size:.75rem;color:var(--gv-m);font-weight:400;margin-left:6px}.gv-g{display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.gv-g.gv-s{grid-template-columns:repeat(auto-fill,minmax(150px,190px))}.gv-c{margin:0;min-width:0}.gv-v{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gv-l);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;padding:0}.gv-s .gv-v{aspect-ratio:9/16}.gv-ex>.gv-c:first-child .gv-v{border-radius:16px}.gv-v img{width:100%;height:100%;object-fit:cover;display:block}.gv-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.gv-p{position:absolute;left:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:var(--gv-a);box-shadow:0 3px 14px rgba(0,0,0,.55);transition:transform .15s}.gv-v:hover .gv-p{transform:scale(1.1)}.gv-ex>.gv-c:first-child .gv-p{width:56px;height:56px;left:14px;bottom:14px}.gv-p:after{content:"";position:absolute;left:16px;top:12px;border-left:14px solid #0c0c10;border-top:9px solid transparent;border-bottom:9px solid transparent}.gv-ex>.gv-c:first-child .gv-p:after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}.gv-t{margin:8px 2px 0;font-size:.88rem;line-height:1.35;color:var(--txt,#e9e9ee)}.gv-ex>.gv-c:first-child .gv-t{font-size:1rem}.gv-r{display:flex;gap:12px;align-items:center;border:1px solid var(--gv-l);border-radius:12px;background:var(--gv-c);padding:8px;text-decoration:none;color:inherit}.gv-r img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.gv-r span{font-size:.9rem;line-height:1.35}@media(max-width:700px){.gv-ex{grid-template-columns:1fr}.gv-grp+.gv-grp{margin-top:34px;padding-top:24px}}@media(max-width:600px){.gv-g.gv-s{grid-template-columns:1fr 1fr}.gv-t{font-size:.82rem}.gv-r img{width:96px}}</style><div class="gv"><div class="gv-grp"><h3>Project Shorts<span class="gv-n">1</span><span class="gv-o">(in Portuguese)</span></h3><div class="gv-g gv-s"><div class="gv-c"><button type="button" class="gv-v" data-id="Z3P2-ZIW_P8" aria-label="Watch: O Canva ficou para trás? No Google, você toca na foto e a IA muda só aquilo"><img src="https://i.ytimg.com/vi/Z3P2-ZIW_P8/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Z3P2-ZIW_P8/hqdefault.jpg'"><span class="gv-p"></span></button><p class="gv-t">O Canva ficou para trás? No Google, você toca na foto e a IA muda só aquilo</p></div></div></div></div><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".gv-v");if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"";b.appendChild(f);});</script>
+<style>.gv{--gv-a:var(--amb,var(--fill,#6C67BD));--gv-l:var(--line,#272730);--gv-c:var(--card,#16161e);--gv-m:var(--mut,#9a9aa6);margin-top:22px}.gv-grp+.gv-grp{margin-top:44px;padding-top:30px;border-top:1px solid var(--gv-l)}.gv h3{font-family:inherit;font-size:1.15rem;font-weight:700;margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.gv h3:before{content:"";width:4px;height:1em;border-radius:2px;background:var(--gv-a);align-self:center}.gv-n{font-size:.8rem;font-weight:500;color:var(--gv-m)}.gv-ex{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;max-width:1100px}.gv-ex.gv-1{grid-template-columns:minmax(0,860px)}.gv-o{font-size:.75rem;color:var(--gv-m);font-weight:400;margin-left:6px}.gv-g{display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.gv-g.gv-s{grid-template-columns:repeat(auto-fill,minmax(150px,190px))}.gv-c{margin:0;min-width:0}.gv-v{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gv-l);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;padding:0}.gv-s .gv-v{aspect-ratio:9/16}.gv-ex>.gv-c:first-child .gv-v{border-radius:16px}.gv-v img{width:100%;height:100%;object-fit:cover;display:block}.gv-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.gv-p{position:absolute;left:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:var(--gv-a);box-shadow:0 3px 14px rgba(0,0,0,.55);transition:transform .15s}.gv-v:hover .gv-p{transform:scale(1.1)}.gv-ex>.gv-c:first-child .gv-p{width:56px;height:56px;left:14px;bottom:14px}.gv-p:after{content:"";position:absolute;left:16px;top:12px;border-left:14px solid #0c0c10;border-top:9px solid transparent;border-bottom:9px solid transparent}.gv-ex>.gv-c:first-child .gv-p:after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}.gv-t{margin:8px 2px 0;font-size:.88rem;line-height:1.35;color:var(--txt,#e9e9ee)}.gv-ex>.gv-c:first-child .gv-t{font-size:1rem}.gv-r{display:flex;gap:12px;align-items:center;border:1px solid var(--gv-l);border-radius:12px;background:var(--gv-c);padding:8px;text-decoration:none;color:inherit}.gv-r img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.gv-r span{font-size:.9rem;line-height:1.35}@media(max-width:700px){.gv-ex{grid-template-columns:1fr}.gv-grp+.gv-grp{margin-top:34px;padding-top:24px}}@media(max-width:600px){.gv-g.gv-s{grid-template-columns:1fr 1fr}.gv-t{font-size:.82rem}.gv-r img{width:96px}}</style><div class="gv"><div class="gv-grp"><h3>Project Shorts<span class="gv-n">1</span><span class="gv-o">(in Portuguese)</span></h3><div class="gv-g gv-s"><div class="gv-c"><button type="button" class="gv-v" data-id="Z3P2-ZIW_P8" aria-label="Watch: O Canva ficou para trás? No Google, você toca na foto e a IA muda só aquilo"><img src="https://i.ytimg.com/vi/Z3P2-ZIW_P8/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Z3P2-ZIW_P8/hqdefault.jpg'"><span class="gv-p"></span></button><p class="gv-t">O Canva ficou para trás? No Google, você toca na foto e a IA muda só aquilo</p></div></div></div></div><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".gv-v");if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"";b.appendChild(f);});</script>
 <!-- VIDEOS:FIM -->
 </div></section>
 
@@ -607,7 +606,7 @@
 <h2>Verified by the kit’s tests</h2>
 <div class="numeros">
 <div class="numero"><b>7 of 7</b><span>automated tests for the prompt builder passed on December 19, 2026. They covered a simple edit with “keep the rest the same,” standardizing color codes, rejecting invalid colors, fonts and cropping, a custom list of details to keep, an incomplete prompt, and exit codes.</span></div>
-<div class="numero"><b>#FACC15</b><span>The prompt builder accepts color codes in several formats ("facc15", "#fc1") and always returns the six-digit format the tools expect. If you enter an invalid code like "yellow", it rejects it and tells you why.</span></div>
+<div class="numero"><b>#6C67BD</b><span>The prompt builder accepts color codes in several formats ("facc15", "#fc1") and always returns the six-digit format the tools expect. If you enter an invalid code like "yellow", it rejects it and tells you why.</span></div>
 <div class="numero"><b>0</b><span>internet requests. The prompt builder runs on your computer and only writes the prompt.</span></div>
 </div>
 <p class="sub" style="font-size:.93rem">The tests check the program that builds the prompt. They don’t measure the results from each image tool. You’ll find the tests in the kit’s tests folder.</p>
@@ -628,18 +627,18 @@
 
 <section class="fecho"><div class="wrap">
 <h2>Which of your photos would you fix first?</h2>
-<p>The Change Just One Detail kit is free to use online at inema.club.</p>
+<p>The Change Just One Detail kit is free to use online at arckhe.</p>
 <div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a></div>
-<p class="tresv"><a href="https://github.com/inematds/foto-muda-so-o-detalhe/blob/main/PROMPTS.md" target="_blank" rel="noopener">Ready-to-use prompts</a><a href="https://github.com/inematds/foto-muda-so-o-detalhe/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Build from scratch (playbook)</a><a href="https://github.com/inematds/foto-muda-so-o-detalhe" target="_blank" rel="noopener">The kit on GitHub</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-foto-muda-so-o-detalhe/blob/main/PROMPTS.md" target="_blank" rel="noopener">Ready-to-use prompts</a><a href="https://github.com/linnoff88-dev/arckhe-foto-muda-so-o-detalhe/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Build from scratch (playbook)</a><a href="https://github.com/linnoff88-dev/arckhe-foto-muda-so-o-detalhe" target="_blank" rel="noopener">The kit on GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>Change Just One Detail · an INEMA kit</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/foto-muda-so-o-detalhe" target="_blank" rel="noopener">GitHub</a>
+    <span>Change Just One Detail · an ARCKHÉ AI kit</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-foto-muda-so-o-detalhe" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>

@@ -1,6 +1,6 @@
 # Change Just One Detail in Your Photo
 
-[![Change just the detail](guia/assets/banner-en.jpg)](https://inematds.github.io/foto-muda-so-o-detalhe/guia/en/)
+[![Change just the detail](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-foto-muda-so-o-detalhe/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ You ask AI to change the color of a shirt and get back a different person, with 
 
 ## 📖 User guide
 
-Full guide (landing page and step-by-step instructions, no technical knowledge required): **https://inematds.github.io/foto-muda-so-o-detalhe/guia/en/**  
+Full guide (landing page and step-by-step instructions, no technical knowledge required): **https://linnoff88-dev.github.io/arckhe-foto-muda-so-o-detalhe/guia/en/**  
 (in progress).
 
 - Ready-to-copy prompts: [PROMPTS.md](PROMPTS.md)
@@ -23,7 +23,7 @@ Full guide (landing page and step-by-step instructions, no technical knowledge r
 Open Claude Code or Codex in a folder of your choice and paste this:
 
 ```text
-Read the repository at https://github.com/inematds/foto-muda-so-o-detalhe (the README, PROMPTS.md, and CHECKLIST.md). Explain in plain language how to ask an AI image tool to change just one part of my photo while keeping everything else the same. Then help me write the prompt for my photo: ask what I want to change and what needs to stay the same. Ask for my approval before installing anything.
+Read the repository at https://github.com/linnoff88-dev/arckhe-foto-muda-so-o-detalhe (the README, PROMPTS.md, and CHECKLIST.md). Explain in plain language how to ask an AI image tool to change just one part of my photo while keeping everything else the same. Then help me write the prompt for my photo: ask what I want to change and what needs to stay the same. Ask for my approval before installing anything.
 ```
 
 ## What it doesn't do
@@ -45,7 +45,7 @@ Read the repository at https://github.com/inematds/foto-muda-so-o-detalhe (the R
 ### Download
 
 ```bash
-git clone https://github.com/inematds/foto-muda-so-o-detalhe.git
+git clone https://github.com/linnoff88-dev/arckhe-foto-muda-so-o-detalhe.git
 cd foto-muda-so-o-detalhe
 ```
 
@@ -114,4 +114,4 @@ Who does what: 🧠 you in a session with the AI · ⚙️ script · 🤖 `claud
 | 6 | Did anything else change? Ask for a fix to just that detail. | Prompt 5 in `PROMPTS.md` | 🧠 |
 | 7 | (Maintenance) Run the tests after changing the program | `python3 -m unittest discover tests` | ⚙️ |
 
-**INEMA.CLUB** · https://inema.club
+**ARCKHÉ AI** · https://arckhe

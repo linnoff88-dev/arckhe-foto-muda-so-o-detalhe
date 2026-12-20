@@ -1,6 +1,6 @@
 # Muda só o detalhe da foto
 
-[![Muda só o detalhe](guia/assets/banner.jpg)](https://inematds.github.io/foto-muda-so-o-detalhe/guia/)
+[![Muda só o detalhe](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-foto-muda-so-o-detalhe/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ uma IA de imagem que aceite pedido em texto; o programa que monta o pedido é op
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo, sem nada técnico): **https://inematds.github.io/foto-muda-so-o-detalhe/guia/**
+Guia completo (landing + passo a passo, sem nada técnico): **https://linnoff88-dev.github.io/arckhe-foto-muda-so-o-detalhe/guia/**
 (em montagem).
 
 - Pedidos prontos para copiar: [PROMPTS.md](PROMPTS.md)
@@ -27,7 +27,7 @@ Guia completo (landing + passo a passo, sem nada técnico): **https://inematds.g
 Abra o Claude Code ou o Codex numa pasta sua e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/foto-muda-so-o-detalhe (o README, o PROMPTS.md e o CHECKLIST.md). Me explique em linguagem simples como pedir para uma IA de imagem mudar só um pedaço da minha foto sem mexer no resto. Depois me ajude a montar o pedido para a minha foto: pergunte o que eu quero mudar e o que tem de ficar igual. Não instale nada sem o meu sim.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-foto-muda-so-o-detalhe (o README, o PROMPTS.md e o CHECKLIST.md). Me explique em linguagem simples como pedir para uma IA de imagem mudar só um pedaço da minha foto sem mexer no resto. Depois me ajude a montar o pedido para a minha foto: pergunte o que eu quero mudar e o que tem de ficar igual. Não instale nada sem o meu sim.
 ```
 
 ## O que ele não faz
@@ -49,7 +49,7 @@ Leia o repositório https://github.com/inematds/foto-muda-so-o-detalhe (o README
 ### Baixar
 
 ```bash
-git clone https://github.com/inematds/foto-muda-so-o-detalhe.git
+git clone https://github.com/linnoff88-dev/arckhe-foto-muda-so-o-detalhe.git
 cd foto-muda-so-o-detalhe
 ```
 
@@ -120,4 +120,4 @@ Quem faz: 🧠 você numa sessão com a IA · ⚙️ script · 🤖 `claude -p` 
 | 6 | Mudou algo a mais? Pedir só o conserto daquele ponto | pedido 5 do `PROMPTS.md` | 🧠 |
 | 7 | (manutenção) Rodar os testes depois de mexer no programa | `python3 -m unittest discover tests` | ⚙️ |
 
-**INEMA.CLUB** · https://inema.club
+**ARCKHÉ AI** · https://arckhe

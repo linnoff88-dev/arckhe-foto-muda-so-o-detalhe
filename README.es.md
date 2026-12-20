@@ -1,6 +1,6 @@
 # Cambia solo un detalle de la foto
 
-[![Cambia solo el detalle](guia/assets/banner-es.jpg)](https://inematds.github.io/foto-muda-so-o-detalhe/guia/es/)
+[![Cambia solo el detalle](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-foto-muda-so-o-detalhe/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -17,7 +17,7 @@ las instrucciones es opcional y se ejecuta en tu computadora.
 
 ## 📖 Guía de uso
 
-Guía completa con página de inicio y pasos sencillos, sin tecnicismos: **https://inematds.github.io/foto-muda-so-o-detalhe/guia/es/**
+Guía completa con página de inicio y pasos sencillos, sin tecnicismos: **https://linnoff88-dev.github.io/arckhe-foto-muda-so-o-detalhe/guia/es/**
 (en preparación).
 
 - Instrucciones listas para copiar: [PROMPTS.md](PROMPTS.md)
@@ -28,7 +28,7 @@ Guía completa con página de inicio y pasos sencillos, sin tecnicismos: **https
 Abre Claude Code o Codex en una carpeta tuya y pega este texto:
 
 ```text
-Lee el repositorio https://github.com/inematds/foto-muda-so-o-detalhe (el README, PROMPTS.md y CHECKLIST.md). Explícame en palabras sencillas cómo pedirle a una IA de imágenes que cambie solo una parte de mi foto sin tocar el resto. Luego ayúdame a preparar las instrucciones para mi foto: pregúntame qué quiero cambiar y qué debe quedar igual. No instales nada sin mi permiso.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-foto-muda-so-o-detalhe (el README, PROMPTS.md y CHECKLIST.md). Explícame en palabras sencillas cómo pedirle a una IA de imágenes que cambie solo una parte de mi foto sin tocar el resto. Luego ayúdame a preparar las instrucciones para mi foto: pregúntame qué quiero cambiar y qué debe quedar igual. No instales nada sin mi permiso.
 ```
 
 ## Qué no hace
@@ -50,7 +50,7 @@ Lee el repositorio https://github.com/inematds/foto-muda-so-o-detalhe (el README
 ### Descargar
 
 ```bash
-git clone https://github.com/inematds/foto-muda-so-o-detalhe.git
+git clone https://github.com/linnoff88-dev/arckhe-foto-muda-so-o-detalhe.git
 cd foto-muda-so-o-detalhe
 ```
 
@@ -122,4 +122,4 @@ que editar o de un cambio, y los códigos de salida del terminal.
 | 6 | Si cambió algo más, pedir que corrija solo ese detalle | Instrucción 5 de `PROMPTS.md` | 🧠 |
 | 7 | (Mantenimiento) Ejecutar las pruebas después de modificar el programa | `python3 -m unittest discover tests` | ⚙️ |
 
-**INEMA.CLUB** · https://inema.club
+**ARCKHÉ AI** · https://arckhe

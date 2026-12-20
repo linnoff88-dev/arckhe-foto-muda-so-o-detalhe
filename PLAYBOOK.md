@@ -46,7 +46,7 @@ foto-muda-so-o-detalhe/
 5. **README** com "O que é", o pedido para colar na IA, "O que ele não faz", "Instalação técnica" e
    "O processo, do início ao fim".
 6. **Guia** pela skill `projetos-landing-guia` (página para leigo, sem comandos), em PT/EN/ES.
-7. **Publicar:** `gh repo create inematds/foto-muda-so-o-detalhe --public --source=. --push` e GitHub Pages por Actions.
+7. **Publicar:** `gh repo create linnoff88-dev/foto-muda-so-o-detalhe --public --source=. --push` e GitHub Pages por Actions.
 
 ## Conferir que funciona
 
