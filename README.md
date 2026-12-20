@@ -120,4 +120,4 @@ Quem faz: 🧠 você numa sessão com a IA · ⚙️ script · 🤖 `claude -p` 
 | 6 | Mudou algo a mais? Pedir só o conserto daquele ponto | pedido 5 do `PROMPTS.md` | 🧠 |
 | 7 | (manutenção) Rodar os testes depois de mexer no programa | `python3 -m unittest discover tests` | ⚙️ |
 
-**ARCKHÉ AI** · https://arckhe
+**ARCKHÉ AI** · https://github.com/linnoff88-dev/arckhe-foto-muda-so-o-detalhe
